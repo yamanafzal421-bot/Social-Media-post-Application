@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="protected">
+
+    <div class="dashboard">
+
+        <nav class="navbar">
+
+            <h2>My Dashboard</h2>
+
+            <div class="menu">
+
+                <a href="Dashbord.html" class="active">My Dashboard</a>
+
+                <a href="profile.html">Profile</a>
+
+                <a href="post.html">Posts</a>
+
+                <button type="button" onclick="logout()">Logout</button>
+
+            </div>
+
+        </nav>
+
+
+        <!-- WELCOME -->
+
+        <div class="welcome">
+
+            <h1 id="welcomeUser">Welcome!</h1>
+
+            <p>Manage your profile and create your posts.</p>
+
+        </div>
+
+
+        <!-- CREATE POST -->
+
+        <div class="post-box">
+
+            <h2>Create New Post</h2>
+
+            <form onsubmit="createPost(event)">
+
+                <label>Post Title</label>
+                <input type="text" id="postTitle" placeholder="Enter Post Title" required>
+
+                <label>Description</label>
+                <textarea id="description" placeholder="Write your description" required></textarea>
+
+                <label>Post Privacy</label>
+
+                <select id="privacy" required>
+                    <option value="public">Public</option>
+                    <option value="private">Private</option>
+                </select>
+
+                <button type="submit">Create Post</button>
+
+            </form>
+
+        </div>
+
+
+        <!-- CURRENT USER POSTS -->
+
+        <h2 class="posts-heading">My Posts</h2>
+
+        <div id="showPosts"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+    <script src="Dashbord.js"></script>
+
+</body>
+</html>

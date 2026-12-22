@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="protected">
+
+    <div class="dashboard">
+
+        <nav class="navbar">
+
+            <h2>Posts</h2>
+
+            <div class="menu">
+
+                <a href="Dashbord.html">My Dashboard</a>
+
+                <a href="profile.html">Profile</a>
+
+                <a href="post.html" class="active">Posts</a>
+
+                <button type="button" onclick="logout()">Logout</button>
+
+            </div>
+
+        </nav>
+
+
+        <div class="welcome">
+
+            <h1>Community Posts</h1>
+
+            <p>Explore public posts shared by users.</p>
+
+        </div>
+
+
+        <h2 class="posts-heading">Available Posts</h2>
+
+        <div id="allPosts"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+    <script src="post.js"></script>
+
+</body>
+</html>
